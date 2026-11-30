@@ -38,6 +38,10 @@
     <div class="wrap footer-inner">
       <span>© {{ 'now' | date: '%Y' }} {{ site.author.name }}</span>
       <span class="footer-links">
+        {%- assign mail = site.data.profile.links | where: "icon", "mail" | first %}
+        {%- if mail %}
+        <a href="{{ mail.url }}">{{ mail.url | remove_first: 'mailto:' }}</a>
+        {%- endif %}
         <a href="https://github.com/{{ site.author.github }}">GitHub</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       </span>

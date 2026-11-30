@@ -11,13 +11,13 @@ links:
   - label: GitHub
     url: https://github.com/wlgptjd333
     icon: github
+  # Cloudflare Email Routing이 지메일로 전달한다. 푸터도 이 주소를 쓴다.
+  - label: Email
+    url: mailto:hello@byhyesung.com
+    icon: mail
   - label: Posts
     url: /posts/
     icon: blog
-  # 메일 주소를 정하면 아래 주석을 풀고 주소를 바꾼다
-  # - label: Email
-  #   url: mailto:hello@byhyesung.com
-  #   icon: mail
 
 # 지금 하고 있는 것 (첫 화면 한 줄). url은 없어도 된다.
 now:
