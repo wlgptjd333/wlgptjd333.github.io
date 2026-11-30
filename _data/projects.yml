@@ -11,7 +11,7 @@
 #   visual: live-chart                  (숫자 대신 작은 시세 그림. CoinFloat용)
 #   category: app | ai | game | study   (위쪽 분류 버튼과 연결)
 #   tags: [기술, 이름]
-#   status: Live | In progress | Done | Coursework
+#   status: Live | In progress | Done | Study
 #   featured: true                      (첫 화면 "Featured"에 보이기)
 #   wide: true                          (첫 화면에서 가로 전체를 쓰는 큰 카드. 대표작 하나만)
 #   links:                              (비공개 저장소는 링크를 넣지 않는다)
@@ -100,13 +100,13 @@
   tags: [Android, Kotlin, Silero VAD]
   status: In progress
 
-- id: vision-ai-coursework
-  title: Vision AI Coursework
+- id: vision-ai-lab
+  title: Vision AI Lab
   emoji: "🧪"
   summary: Machine vision, model serving, pose estimation, and motion capture exercises in one place.
   category: study
   tags: [OpenCV, PyTorch, FastAPI]
-  status: Coursework
+  status: Study
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/vision-ai-lab" }
 
@@ -116,7 +116,7 @@
   summary: From ROI and rules through SIFT, OCR, anomaly detection, and few-shot learning to a FastAPI inspection dashboard.
   category: study
   tags: [OpenCV, PyTorch, FastAPI]
-  status: Coursework
+  status: Study
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/machine-vision-pipeline" }
 
@@ -126,16 +126,16 @@
   summary: A Hugging Face sentiment model served with FastAPI, with database storage and async processing on Redis and Celery.
   category: study
   tags: [FastAPI, Hugging Face, Celery]
-  status: Coursework
+  status: Study
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/fastapi-sentiment-api" }
 
 - id: ai-dev-basics
-  title: AI Foundations Coursework
+  title: AI Dev Basics
   emoji: "📚"
   summary: Python, SQL, web, data analysis, machine learning, deep learning, and OpenCV exercises in one place.
   category: study
   tags: [Python, ML, Web]
-  status: Coursework
+  status: Study
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/ai-dev-basics" }
