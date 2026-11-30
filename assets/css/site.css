@@ -1,16 +1,17 @@
-/* ===== 색·크기 토큰 (애플 사이트 느낌, GitHub 프로필 그림과 같은 색) ===== */
+/* ===== 색·크기 토큰 (따뜻한 종이 바탕. GitHub 프로필 그림은 GitHub 화면에 맞춰 차가운 색을 쓴다) ===== */
 :root {
-  --bg: #f5f5f7;
-  --surface: #ffffff;
-  --surface-2: #f0f0f2;
-  --text: #1d1d1f;
-  --muted: #6e6e73;
-  --line: #e3e3e8;
-  --accent: #0066cc;
-  --live: #1d8a3a;   --live-bg: #e3f4e7;
-  --wip: #b25000;    --wip-bg: #fdeedb;
-  --done: #0066cc;   --done-bg: #e6f0fb;
-  --study: #6e6e73;  --study-bg: #ececef;
+  --bg: #f7f5f0;
+  --surface: #fffefb;
+  --surface-2: #f1eee7;
+  --text: #1f1d1a;
+  --muted: #6b6760;
+  --line: #e5e0d6;
+  --accent: #3563e9;
+  --live: #1f8a4c;   --live-bg: #e3f3e6;
+  --wip: #a1580d;    --wip-bg: #fbeed9;
+  --done: #4458b8;   --done-bg: #e9ebf8;
+  --study: #6b6760;  --study-bg: #eeeae2;
+  --glow-a: #3563e9; --glow-b: #f0a050; --glow-c: #e8705a;
   --radius: 22px;
   --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .05);
   --shadow-hover: 0 2px 4px rgba(0, 0, 0, .05), 0 16px 36px rgba(0, 0, 0, .09);
@@ -21,17 +22,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #000000;
-    --surface: #1c1c1e;
-    --surface-2: #2c2c2e;
-    --text: #f5f5f7;
-    --muted: #98989d;
-    --line: #38383a;
-    --accent: #2997ff;
-    --live: #30d158;   --live-bg: #12301b;
-    --wip: #ff9f0a;    --wip-bg: #3a2a10;
-    --done: #64a8ff;   --done-bg: #14263d;
-    --study: #a1a1a6;  --study-bg: #2c2c2e;
+    --bg: #141311;
+    --surface: #1e1c19;
+    --surface-2: #2a2824;
+    --text: #efece6;
+    --muted: #a39e95;
+    --line: #36332e;
+    --accent: #7f9cff;
+    --live: #6fd39a;   --live-bg: #183325;
+    --wip: #f2b56b;    --wip-bg: #3a2a15;
+    --done: #a3afff;   --done-bg: #252a4a;
+    --study: #b0aba2;  --study-bg: #2a2824;
     --shadow: none;
     --shadow-hover: none;
     --glow: .26;
@@ -39,17 +40,17 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #000000;
-  --surface: #1c1c1e;
-  --surface-2: #2c2c2e;
-  --text: #f5f5f7;
-  --muted: #98989d;
-  --line: #38383a;
-  --accent: #2997ff;
-  --live: #30d158;   --live-bg: #12301b;
-  --wip: #ff9f0a;    --wip-bg: #3a2a10;
-  --done: #64a8ff;   --done-bg: #14263d;
-  --study: #a1a1a6;  --study-bg: #2c2c2e;
+  --bg: #141311;
+  --surface: #1e1c19;
+  --surface-2: #2a2824;
+  --text: #efece6;
+  --muted: #a39e95;
+  --line: #36332e;
+  --accent: #7f9cff;
+  --live: #6fd39a;   --live-bg: #183325;
+  --wip: #f2b56b;    --wip-bg: #3a2a15;
+  --done: #a3afff;   --done-bg: #252a4a;
+  --study: #b0aba2;  --study-bg: #2a2824;
   --shadow: none;
   --shadow-hover: none;
   --glow: .26;
@@ -113,9 +114,9 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 .hero::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: var(--glow);
   background:
-    radial-gradient(440px 280px at 0% 100%, #2997ff, transparent 70%),
-    radial-gradient(400px 260px at 100% 0%, #bf5af2, transparent 70%),
-    radial-gradient(320px 220px at 68% 115%, #ff375f, transparent 70%);
+    radial-gradient(440px 280px at 0% 100%, var(--glow-a), transparent 70%),
+    radial-gradient(400px 260px at 100% 0%, var(--glow-b), transparent 70%),
+    radial-gradient(320px 220px at 68% 115%, var(--glow-c), transparent 70%);
 }
 .hero > * { position: relative; }
 .hero-name { font-size: 56px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
@@ -126,7 +127,7 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
   padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600;
   background: var(--surface-2); color: var(--text);
 }
-.hero-chips li.is-primary { background: linear-gradient(90deg, #2997ff, #bf5af2 55%, #ff375f); color: #fff; }
+.hero-chips li.is-primary { background: linear-gradient(90deg, var(--glow-a), #9a6be8 50%, var(--glow-c)); color: #fff; }
 .link-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
 .pill {
   display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px;
@@ -213,6 +214,22 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 .tags li { font-size: 12.5px; color: var(--muted); background: var(--surface-2); padding: 3px 10px; border-radius: 999px; }
 .project-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .project-links a { display: inline-flex; align-items: center; gap: 3px; font-weight: 600; font-size: 14.5px; }
+/* 보통 카드에서는 두 묶음이 없는 것처럼 위에서 아래로 쌓인다 */
+.project-main, .project-side { display: contents; }
+
+/* 대표작: 첫 화면에서 가로 전체를 쓰는 큰 카드 (projects.yml의 wide: true) */
+.project-wide {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px 44px; align-items: center;
+  padding: 32px 36px;
+}
+.project-wide .project-main { display: flex; flex-direction: column; }
+.project-wide .project-side { display: flex; flex-direction: column; }
+.project-wide .project-title { font-size: 28px; }
+.project-wide .project-role { font-size: 14.5px; }
+.project-wide .project-summary { font-size: 16px; flex: none; }
+.project-wide .stats { margin-top: 0; padding-top: 0; border-top: 0; gap: 36px; }
+.project-wide .stat-value { font-size: 34px; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
 .filter {
@@ -266,6 +283,10 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
   .hero-visual { justify-content: flex-start; }
   .pose-card { max-width: 260px; }
   .grid { grid-template-columns: 1fr; }
+  .project-wide { grid-template-columns: 1fr; padding: 24px; }
+  .project-wide .project-title { font-size: 22px; }
+  .project-wide .stats { margin-top: 6px; padding-top: 16px; border-top: 1px solid var(--line); gap: 24px; }
+  .project-wide .stat-value { font-size: 26px; }
   .section { margin-top: 44px; }
   .section-head h2 { font-size: 22px; }
   .page-head h1 { font-size: 32px; }

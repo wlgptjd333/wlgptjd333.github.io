@@ -39,7 +39,7 @@ layout: default
   </div>
   <div class="grid">
     {%- assign featured = site.data.projects | where: "featured", true -%}
-    {%- for p in featured %}{% include project-card.html project=p %}{% endfor %}
+    {%- for p in featured %}{% include project-card.html project=p wide=p.wide %}{% endfor %}
   </div>
 </section>
 
