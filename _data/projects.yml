@@ -54,7 +54,7 @@
 - id: bean-leaf-api
   title: Bean Leaf Disease API
   emoji: "🌱"
-  summary: A fine-tuned ResNet-18 that sorts bean leaf photos into healthy, angular leaf spot, and rust, served through sync and async FastAPI endpoints.
+  summary: Fine-tuned ResNet-18 to sort bean leaf photos into healthy, angular leaf spot, and rust, then measured it behind sync and async FastAPI endpoints.
   stats:
     - { value: "97.7%", label: test accuracy }
     - { value: "22 ms", label: API response }
