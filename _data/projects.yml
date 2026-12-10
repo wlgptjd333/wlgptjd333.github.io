@@ -7,7 +7,7 @@
 #   role: 맡은 일 한 줄                 (없어도 된다)
 #   summary: 한두 문장 설명
 #   stats:                              (없어도 된다. 큰 숫자 두 개까지(wide는 세 개까지), 바뀌지 않는 측정값만)
-#     - { value: "99.0%", label: action accuracy }
+#     - { value: "99.03%", label: action accuracy }
 #   visual: live-chart                  (숫자 대신 작은 시세 그림. CoinFloat용)
 #   category: app | ai | game | study   (위쪽 분류 버튼과 연결)
 #   tags: [기술, 이름]
@@ -24,7 +24,7 @@
   role: Team lead · Graduation project
   summary: A 2D boxing game you play with just a webcam. MediaPipe Pose joints go into a tiny 4-frame 1D-CNN that tells 7 moves apart — punch, uppercut, guard, squat and more — and the result drives a Godot game over UDP.
   stats:
-    - { value: "99.0%", label: action accuracy }
+    - { value: "99.03%", label: action accuracy }
     - { value: "30 FPS", label: "on CPU, no GPU" }
     - { value: "11 ms", label: per frame }
   category: game
@@ -71,7 +71,7 @@
   role: Team member · labeling tool and data QA
   summary: Built a labeling tool, cross-checked all 900 photos, and fixed 235 labels before training YOLO11.
   stats:
-    - { value: "0.749", label: "val mAP50–95, up from 0.470" }
+    - { value: "0.749", label: "val mAP50–95 (from 0.470) · test 0.639" }
   category: ai
   tags: [YOLO11, Python, Labeling tool]
   status: Done
