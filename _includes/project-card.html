@@ -5,13 +5,14 @@
 {%- when "Done" -%}{%- assign status_class = "done" -%}
 {%- else -%}{%- assign status_class = "lab" -%}
 {%- endcase -%}
+{%- assign h = include.level | default: 3 %}
 <article class="card project{% if include.wide %} project-wide{% endif %}" data-category="{{ p.category }}" id="{{ p.id }}">
   <div class="project-main">
     <div class="project-top">
       <span class="project-emoji" aria-hidden="true">{{ p.emoji }}</span>
       <span class="status status-{{ status_class }}">{% if status_class == "live" or status_class == "wip" %}<span class="status-dot" aria-hidden="true"></span>{% endif %}{{ p.status }}</span>
     </div>
-    <h3 class="project-title">{{ p.title }}</h3>
+    <h{{ h }} class="project-title">{{ p.title }}</h{{ h }}>
     {%- if p.role %}
     <p class="project-role">{{ p.role }}</p>
     {%- endif %}
