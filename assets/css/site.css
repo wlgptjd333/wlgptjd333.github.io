@@ -73,6 +73,7 @@ a:hover { text-decoration: underline; }
 img { max-width: 100%; height: auto; }
 h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 .muted { color: var(--muted); }
+.muted a { text-decoration: underline; text-underline-offset: 2px; }
 .icon { width: 1em; height: 1em; flex: none; vertical-align: -0.125em; }
 
 .wrap { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
@@ -236,7 +237,7 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 }
 .filter:hover { color: var(--text); }
 .filter[aria-pressed="true"] { background: var(--text); color: var(--surface); }
-.filter .count { opacity: .6; font-weight: 500; margin-left: 2px; }
+.filter .count { opacity: .8; font-weight: 500; margin-left: 2px; }
 
 /* ===== 글 목록 ===== */
 .post-list { list-style: none; margin: 0; padding: 6px 0; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
