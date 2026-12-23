@@ -5,12 +5,12 @@ tags: [Notice]
 ---
 
 Until now, `byhyesung.com` sent you straight to the CoinFloat page.
-From today, this is my **home**: the projects I build and the things I learn, all in one place.
+From today, this is my **home**: the projects I build and what I learn from them.
 
 ## What's here
 
-- **Projects** — AI, apps, and games I've built, plus what I study. Each card links straight to the website, download, or GitHub repo.
-- **Posts** — class notes, project logs, and retrospectives.
+- **Projects** — AI, apps, and games I've built. Each card links straight to the website, download, or GitHub repo.
+- **Posts** — project logs, notes, and retrospectives.
 
 ## Addresses
 

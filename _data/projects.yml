@@ -21,8 +21,8 @@
 - id: body-hero
   title: Body Hero
   emoji: "🥊"
-  role: Team lead · Graduation project
-  summary: A 2D boxing game you play with just a webcam. MediaPipe Pose joints go into a tiny 4-frame 1D-CNN that tells 7 moves apart — punch, uppercut, guard, squat and more — and the result drives a Godot game over UDP.
+  role: Team lead · team of 3
+  summary: A 2D boxing game played with a webcam. A 19,783-parameter 1D-CNN reads four frames of MediaPipe Pose joints, tells 7 moves apart on the CPU, and drives a Godot game over UDP.
   stats:
     - { value: "99.03%", label: action accuracy }
     - { value: "30 FPS", label: "on CPU, no GPU" }
@@ -39,8 +39,8 @@
 - id: store-anomaly-service
   title: Unmanned Store Anomaly Detection
   emoji: "🏪"
-  role: Personal project
-  summary: Spotting vandalism, violence, loitering, and falls in an unmanned store from 2D pose sequences, served as a web app.
+  role: Solo · training to deployment
+  summary: Detects vandalism, violence, loitering, and falls in an unmanned store from 2D pose sequences. One repository covers training, inference, and the web service.
   stats:
     - { value: "17", label: actions to tell apart }
     - { value: "90.2%", label: accuracy on an unseen person }
@@ -54,7 +54,7 @@
 - id: bean-leaf-api
   title: Bean Leaf Disease API
   emoji: "🌱"
-  summary: Fine-tuned ResNet-18 to sort bean leaf photos into healthy, angular leaf spot, and rust.
+  summary: A fine-tuned ResNet-18 that sorts bean leaf photos into healthy, angular leaf spot, and rust, served through sync and async APIs.
   stats:
     - { value: "97.7%", label: test accuracy }
     - { value: "22 ms", label: API response }
@@ -68,7 +68,7 @@
 - id: kimchi-inspection
   title: Kimchi Foreign Object Detection
   emoji: "🥬"
-  role: Team member · labeling tool and data QA
+  role: Team project · labeling tool and data QA
   summary: Built a labeling tool, cross-checked all 900 photos, and fixed 235 labels before training YOLO11.
   stats:
     - { value: "0.749", label: "val mAP50–95 (from 0.470) · test 0.639" }
@@ -82,7 +82,7 @@
 - id: coinfloat
   title: CoinFloat
   emoji: "🪙"
-  summary: A tiny floating window with live crypto prices on top of any Android app. I use it daily and keep shipping fixes.
+  summary: Live crypto prices floating over any Android app, with the same chart on the web.
   visual: live-chart
   category: app
   tags: [Kotlin, WebSocket, JavaScript]
@@ -91,6 +91,17 @@
     - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
     - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
     - { label: GitHub, url: "https://github.com/wlgptjd333/coin-float" }
+
+- id: key-flow
+  title: KeyFlow
+  emoji: "⌨️"
+  summary: Record keyboard and mouse input on Windows, edit it as plain text, and repeat. One small executable, nothing to install.
+  category: app
+  tags: ["C#", WinForms, Win32]
+  status: Live
+  links:
+    - { label: Download, url: "https://github.com/wlgptjd333/key-flow/releases/latest" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/key-flow" }
 
 - id: sori-recorder
   title: Sori Recorder
@@ -103,7 +114,7 @@
 - id: vision-ai-lab
   title: Vision AI Lab
   emoji: "🧪"
-  summary: Machine vision, model serving, pose estimation, and motion capture exercises in one place.
+  summary: Small experiments in pipeline monitoring, motion capture, synthetic data, and pose estimation.
   category: study
   tags: [OpenCV, PyTorch, FastAPI]
   status: Study
@@ -113,27 +124,27 @@
 - id: machinevision
   title: Machine Vision Inspection
   emoji: "🔍"
-  summary: From ROI and rules through SIFT, OCR, anomaly detection, and few-shot learning to a FastAPI inspection dashboard.
-  category: study
+  summary: Factory-style visual inspection, from ROI and rules to OCR, anomaly detection, and a FastAPI dashboard. 92.8% accuracy on MVTec AD bottle.
+  category: ai
   tags: [OpenCV, PyTorch, FastAPI]
-  status: Study
+  status: Done
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/machine-vision-pipeline" }
 
 - id: fastapi-sentiment
   title: Sentiment Analysis API
   emoji: "💬"
-  summary: A Hugging Face sentiment model served with FastAPI, with database storage and async processing on Redis and Celery.
-  category: study
+  summary: A Hugging Face sentiment model served with FastAPI, with PostgreSQL storage and async jobs on Redis and Celery.
+  category: ai
   tags: [FastAPI, Hugging Face, Celery]
-  status: Study
+  status: Done
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/fastapi-sentiment-api" }
 
 - id: ai-dev-basics
   title: AI Dev Basics
   emoji: "📚"
-  summary: Python, SQL, web, data analysis, machine learning, deep learning, and OpenCV exercises in one place.
+  summary: Fundamentals in Python, SQL, web, data analysis, machine learning, and OpenCV.
   category: study
   tags: [Python, ML, Web]
   status: Study

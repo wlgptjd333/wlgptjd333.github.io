@@ -2,4 +2,4 @@
 - { id: app, label: Apps }
 - { id: ai, label: AI & Vision }
 - { id: game, label: Games }
-- { id: study, label: Study }
+- { id: study, label: Lab }
