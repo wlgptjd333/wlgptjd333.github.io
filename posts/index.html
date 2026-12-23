@@ -1,11 +1,11 @@
 ---
 layout: default
 title: Posts
-description: Class notes, project logs, and retrospectives
+description: Technical notes, project logs, and retrospectives
 ---
 <header class="page-head">
   <h1>Posts</h1>
-  <p class="muted">Class notes, project logs, and retrospectives. <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+  <p class="muted">Technical notes, project logs, and retrospectives. <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
 </header>
 
 {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}

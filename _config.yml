@@ -22,6 +22,15 @@ plugins:
   - jekyll-sitemap
 
 defaults:
+  # 링크를 공유할 때 뜨는 그림. 프로필 저장소의 scripts/render_hero.py로 만든다
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/img/share.png
+        width: 1200
+        height: 630
+        alt: Hyesung Ji. I build AI that reads human motion on camera
   - scope:
       path: ""
       type: posts
