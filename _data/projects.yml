@@ -36,6 +36,21 @@
     - { label: Download, url: "https://github.com/wlgptjd333/body-hero/releases/latest" }
     - { label: GitHub, url: "https://github.com/wlgptjd333/body-hero" }
 
+- id: kimchi-inspection
+  title: Kimchi Foreign Object Detection
+  emoji: "🥬"
+  role: Team of 6 · model experiments, DB and API
+  summary: Finds foreign objects in kimchi photos, decides pass or fail, and tracks quality by shift. Browning is still an open problem at 5.6% mAP.
+  stats:
+    - { value: "87.3%", label: "test mAP, 5 object types" }
+    - { value: "73.7%", label: with browning }
+  category: ai
+  tags: [YOLO11, Django, FastAPI, Celery]
+  status: In progress
+  featured: true
+  links:
+    - { label: GitHub, url: "https://github.com/ariuck/group_3" }
+
 - id: store-anomaly-service
   title: Unmanned Store Anomaly Detection
   emoji: "🏪"
@@ -51,32 +66,6 @@
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/store-anomaly-service" }
 
-- id: coinfloat
-  title: CoinFloat
-  emoji: "🪙"
-  summary: Live crypto prices floating over any Android app, plus one advanced chart shared by the app and the web. No server of its own.
-  visual: live-chart
-  category: app
-  tags: [Kotlin, WebSocket, JavaScript]
-  status: Live
-  links:
-    - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
-    - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
-    - { label: GitHub, url: "https://github.com/wlgptjd333/coin-float" }
-
-- id: keyflow
-  title: KeyFlow
-  emoji: "⌨️"
-  summary: Record keyboard and mouse input, edit it as plain text, and repeat it. One small Windows executable with its own script language and editor.
-  stats:
-    - { value: "~100 KB", label: "single file, no install" }
-  category: app
-  tags: [C#, WinForms, Template matching]
-  status: Live
-  links:
-    - { label: Download, url: "https://github.com/wlgptjd333/key-flow/releases/latest" }
-    - { label: GitHub, url: "https://github.com/wlgptjd333/key-flow" }
-
 - id: bean-leaf-api
   title: Bean Leaf Disease API
   emoji: "🌱"
@@ -90,28 +79,6 @@
   featured: true
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/bean-leaf-disease-api" }
-
-- id: kimchi-inspection
-  title: Kimchi Foreign Object Detection
-  emoji: "🥬"
-  role: Team member · labeling tool and data QA
-  summary: Built a labeling tool, cross-checked all 900 photos, and fixed 235 labels before training YOLO11.
-  stats:
-    - { value: "0.749", label: "val mAP50–95 (from 0.470) · test 0.639" }
-  category: ai
-  tags: [YOLO11, Python, Labeling tool]
-  status: Done
-  featured: true
-  links:
-    - { label: GitHub, url: "https://github.com/ariuck/group_3" }
-
-- id: sori-recorder
-  title: Sori Recorder
-  emoji: "🎙️"
-  summary: A personal Android recorder that keeps only the parts where someone is speaking. Voice detection runs on the phone.
-  category: app
-  tags: [Android, Kotlin, Silero VAD]
-  status: In progress
 
 - id: vision-ai-lab
   title: Vision AI Lab
@@ -142,3 +109,37 @@
   status: Lab
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/fastapi-sentiment-api" }
+
+- id: coinfloat
+  title: CoinFloat
+  emoji: "🪙"
+  summary: Live crypto prices floating over any Android app, plus one advanced chart shared by the app and the web. No server of its own.
+  visual: live-chart
+  category: app
+  tags: [Kotlin, WebSocket, JavaScript]
+  status: Live
+  links:
+    - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
+    - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/coin-float" }
+
+- id: keyflow
+  title: KeyFlow
+  emoji: "⌨️"
+  summary: Record keyboard and mouse input, edit it as plain text, and repeat it. One small Windows executable with its own script language and editor.
+  stats:
+    - { value: "~100 KB", label: "single file, no install" }
+  category: app
+  tags: [C#, WinForms, Template matching]
+  status: Live
+  links:
+    - { label: Download, url: "https://github.com/wlgptjd333/key-flow/releases/latest" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/key-flow" }
+
+- id: sori-recorder
+  title: Sori Recorder
+  emoji: "🎙️"
+  summary: A personal Android recorder that keeps only the parts where someone is speaking. Voice detection runs on the phone.
+  category: app
+  tags: [Android, Kotlin, Silero VAD]
+  status: In progress

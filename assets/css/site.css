@@ -186,7 +186,9 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 .project-summary { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.6; flex: 1; }
 .stats { display: flex; gap: 28px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .stat { display: flex; flex-direction: column; }
-.stat-value { font-size: 26px; font-weight: 750; letter-spacing: -0.03em; line-height: 1.15; }
+.stat-value { font-size: 26px; font-weight: 750; letter-spacing: -0.03em; line-height: 1.15; white-space: nowrap; }
+/* 좁은 카드에는 숫자를 두 개까지만 보인다 */
+.project:not(.project-wide) .stat:nth-child(n+3) { display: none; }
 .stat-label { margin-top: 2px; font-size: 12.5px; color: var(--muted); }
 .spark { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .spark-svg { display: block; width: 100%; height: auto; overflow: visible; }
