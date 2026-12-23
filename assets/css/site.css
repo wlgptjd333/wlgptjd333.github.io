@@ -7,7 +7,7 @@
   --muted: #6b6760;
   --line: #e5e0d6;
   --accent: #3563e9;
-  --live: #1f8a4c;   --live-bg: #e3f3e6;
+  --live: #1a7340;   --live-bg: #e3f3e6;
   --wip: #a1580d;    --wip-bg: #fbeed9;
   --done: #4458b8;   --done-bg: #e9ebf8;
   --lab: #6b6760;  --lab-bg: #eeeae2;
@@ -139,6 +139,13 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 
 /* 자세 인식 카드 (_includes/pose-card.html) */
 .pose-card { display: block; width: 100%; max-width: 340px; height: auto; filter: drop-shadow(0 14px 30px rgba(0, 0, 0, .12)); }
+.pose-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pose-light { display: none; }
+  :root:not([data-theme="light"]) .pose-dark { display: block; }
+}
+:root[data-theme="dark"] .pose-light { display: none; }
+:root[data-theme="dark"] .pose-dark { display: block; }
 .status-dot::after, .now-dot::after { animation: pulse 2s ease-out infinite; }
 @keyframes pulse { from { transform: scale(1); opacity: .7; } to { transform: scale(2.6); opacity: 0; } }
 

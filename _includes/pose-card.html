@@ -1,6 +1,10 @@
 <!-- Body Hero 실제 플레이 기록 재생. GitHub 프로필 저장소의 scripts/replay.py로 만든다.
-     게임 화면처럼 거울 화면이라 오른손이 보는 사람 기준 오른쪽에 있다. -->
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/pose-replay-still.svg' | relative_url }}">
-  <img class="pose-card" src="{{ '/assets/img/pose-replay.svg' | relative_url }}" width="400" height="460" alt="Recorded Body Hero gameplay: a mirrored skeleton with live class probabilities from the shipped model">
+     게임 화면처럼 거울 화면이라 오른손이 보는 사람 기준 오른쪽에 있다.
+     밝은 그림과 어두운 그림 중 지금 테마에 맞는 것만 보인다(site.css). 숨은 그림은 lazy라 내려받지 않는다. -->
+{%- assign themes = "light,dark" | split: "," %}
+{%- for t in themes %}
+<picture class="pose-{{ t }}">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/pose-replay-still-' | append: t | append: '.svg' | relative_url }}">
+  <img class="pose-card" src="{{ '/assets/img/pose-replay-' | append: t | append: '.svg' | relative_url }}" width="400" height="460" loading="lazy" alt="Recorded Body Hero gameplay: a mirrored skeleton with live class probabilities from the shipped model">
 </picture>
+{%- endfor %}
