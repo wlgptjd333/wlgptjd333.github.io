@@ -3,7 +3,7 @@
 {%- when "Live" -%}{%- assign status_class = "live" -%}
 {%- when "In progress" -%}{%- assign status_class = "wip" -%}
 {%- when "Done" -%}{%- assign status_class = "done" -%}
-{%- else -%}{%- assign status_class = "study" -%}
+{%- else -%}{%- assign status_class = "lab" -%}
 {%- endcase -%}
 <article class="card project{% if include.wide %} project-wide{% endif %}" data-category="{{ p.category }}" id="{{ p.id }}">
   <div class="project-main">
