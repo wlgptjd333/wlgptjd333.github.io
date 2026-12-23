@@ -59,7 +59,6 @@
   category: app
   tags: [Kotlin, WebSocket, JavaScript]
   status: Live
-  featured: true
   links:
     - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
     - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
@@ -74,7 +73,6 @@
   category: app
   tags: [C#, WinForms, Template matching]
   status: Live
-  featured: true
   links:
     - { label: Download, url: "https://github.com/wlgptjd333/key-flow/releases/latest" }
     - { label: GitHub, url: "https://github.com/wlgptjd333/key-flow" }
@@ -122,7 +120,6 @@
   category: lab
   tags: [Prometheus, Three.js, PyTorch, FastAPI]
   status: Lab
-  featured: true
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/vision-ai-lab" }
 
