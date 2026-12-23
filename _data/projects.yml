@@ -25,7 +25,7 @@
   summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart on CPU, and drives a Godot game over UDP.
   stats:
     - { value: "99.03%", label: holdout accuracy }
-    - { value: "89.5%", label: new sessions }
+    - { value: "89.5%", label: unseen recording groups }
     - { value: "11 ms", label: per frame }
   category: game
   tags: [MediaPipe Pose, TensorFlow, 1D-CNN, Godot, UDP]
