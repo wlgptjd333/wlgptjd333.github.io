@@ -25,8 +25,8 @@
   summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart, and drives a Godot game over UDP.
   stats:
     - { value: "99.03%", label: holdout accuracy }
-    - { value: "30 FPS", label: "on CPU, no GPU" }
-    - { value: "11 ms", label: per frame }
+    - { value: "89.5%", label: unseen recordings }
+    - { value: "11 ms", label: "per frame, no GPU" }
   category: game
   tags: [MediaPipe Pose, TensorFlow, 1D-CNN, Godot, UDP]
   status: Done
@@ -57,7 +57,7 @@
   summary: Tells 17 actions apart per person on camera, from vandalism to falls. Pose training, a GPU inference server, and the web app in one repository.
   stats:
     - { value: "17", label: actions to tell apart }
-    - { value: "90.2%", label: accuracy on an unseen person }
+    - { value: "90.2%", label: accuracy on one unseen person }
   category: ai
   tags: [YOLO Pose, PyTorch, Django, FastAPI]
   status: In progress
