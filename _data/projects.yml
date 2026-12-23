@@ -40,7 +40,7 @@
   title: Unmanned Store Anomaly Detection
   emoji: "🏪"
   role: Personal project
-  summary: Tells 17 actions apart per person in store footage, from vandalism to falls. Pose training, a GPU inference server, and the web app in one repository.
+  summary: Tells 17 actions apart per person on camera, from vandalism to falls. Pose training, a GPU inference server, and the web app in one repository.
   stats:
     - { value: "17", label: actions to tell apart }
     - { value: "90.2%", label: accuracy on an unseen person }
