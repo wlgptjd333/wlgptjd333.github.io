@@ -9,9 +9,9 @@
 #   stats:                              (없어도 된다. 큰 숫자 두 개까지(wide는 세 개까지), 바뀌지 않는 측정값만)
 #     - { value: "99.03%", label: action accuracy }
 #   visual: live-chart                  (숫자 대신 작은 시세 그림. CoinFloat용)
-#   category: app | ai | game | study   (위쪽 분류 버튼과 연결)
+#   category: app | ai | game | lab     (위쪽 분류 버튼과 연결)
 #   tags: [기술, 이름]
-#   status: Live | In progress | Done | Study
+#   status: Live | In progress | Done | Lab
 #   featured: true                      (첫 화면 "Featured"에 보이기)
 #   wide: true                          (첫 화면에서 가로 전체를 쓰는 큰 카드. 대표작 하나만)
 #   links:                              (비공개 저장소는 링크를 넣지 않는다)
@@ -21,10 +21,10 @@
 - id: body-hero
   title: Body Hero
   emoji: "🥊"
-  role: Team lead · Graduation project
-  summary: A 2D boxing game you play with just a webcam. MediaPipe Pose joints go into a tiny 4-frame 1D-CNN that tells 7 moves apart — punch, uppercut, guard, squat and more — and the result drives a Godot game over UDP.
+  role: Team lead · team of 3
+  summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart, and drives a Godot game over UDP.
   stats:
-    - { value: "99.03%", label: action accuracy }
+    - { value: "99.03%", label: holdout accuracy }
     - { value: "30 FPS", label: "on CPU, no GPU" }
     - { value: "11 ms", label: per frame }
   category: game
@@ -40,7 +40,7 @@
   title: Unmanned Store Anomaly Detection
   emoji: "🏪"
   role: Personal project
-  summary: Spotting vandalism, violence, loitering, and falls in an unmanned store from 2D pose sequences, served as a web app.
+  summary: Tells 17 actions apart per person in store footage, from vandalism to falls. Pose training, a GPU inference server, and the web app in one repository.
   stats:
     - { value: "17", label: actions to tell apart }
     - { value: "90.2%", label: accuracy on an unseen person }
@@ -50,6 +50,34 @@
   featured: true
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/store-anomaly-service" }
+
+- id: coinfloat
+  title: CoinFloat
+  emoji: "🪙"
+  summary: Live crypto prices floating over any Android app, plus one advanced chart shared by the app and the web. No server of its own.
+  visual: live-chart
+  category: app
+  tags: [Kotlin, WebSocket, JavaScript]
+  status: Live
+  featured: true
+  links:
+    - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
+    - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/coin-float" }
+
+- id: keyflow
+  title: KeyFlow
+  emoji: "⌨️"
+  summary: Record keyboard and mouse input, edit it as plain text, and repeat it. One small Windows executable with its own script language and editor.
+  stats:
+    - { value: "~100 KB", label: "single file, no install" }
+  category: app
+  tags: [C#, WinForms, Template matching]
+  status: Live
+  featured: true
+  links:
+    - { label: Download, url: "https://github.com/wlgptjd333/key-flow/releases/latest" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/key-flow" }
 
 - id: bean-leaf-api
   title: Bean Leaf Disease API
@@ -79,19 +107,6 @@
   links:
     - { label: GitHub, url: "https://github.com/ariuck/group_3" }
 
-- id: coinfloat
-  title: CoinFloat
-  emoji: "🪙"
-  summary: A tiny floating window with live crypto prices on top of any Android app. I use it daily and keep shipping fixes.
-  visual: live-chart
-  category: app
-  tags: [Kotlin, WebSocket, JavaScript]
-  status: Live
-  links:
-    - { label: Website, url: "https://coinfloat.byhyesung.com/about.html" }
-    - { label: Download, url: "https://github.com/wlgptjd333/coin-float/releases/latest" }
-    - { label: GitHub, url: "https://github.com/wlgptjd333/coin-float" }
-
 - id: sori-recorder
   title: Sori Recorder
   emoji: "🎙️"
@@ -103,20 +118,21 @@
 - id: vision-ai-lab
   title: Vision AI Lab
   emoji: "🧪"
-  summary: Machine vision, model serving, pose estimation, and motion capture exercises in one place.
-  category: study
-  tags: [OpenCV, PyTorch, FastAPI]
-  status: Study
+  summary: Experiments in serving observability, motion capture on the web, pose sequences, and synthetic data.
+  category: lab
+  tags: [Prometheus, Three.js, PyTorch, FastAPI]
+  status: Lab
+  featured: true
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/vision-ai-lab" }
 
 - id: machinevision
   title: Machine Vision Inspection
   emoji: "🔍"
-  summary: From ROI and rules through SIFT, OCR, anomaly detection, and few-shot learning to a FastAPI inspection dashboard.
-  category: study
+  summary: Rules, SIFT, OCR, anomaly detection, and few-shot learning compared on fixed thresholds, with failures written down.
+  category: lab
   tags: [OpenCV, PyTorch, FastAPI]
-  status: Study
+  status: Lab
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/machine-vision-pipeline" }
 
@@ -124,18 +140,8 @@
   title: Sentiment Analysis API
   emoji: "💬"
   summary: A Hugging Face sentiment model served with FastAPI, with database storage and async processing on Redis and Celery.
-  category: study
+  category: lab
   tags: [FastAPI, Hugging Face, Celery]
-  status: Study
+  status: Lab
   links:
     - { label: GitHub, url: "https://github.com/wlgptjd333/fastapi-sentiment-api" }
-
-- id: ai-dev-basics
-  title: AI Dev Basics
-  emoji: "📚"
-  summary: Python, SQL, web, data analysis, machine learning, deep learning, and OpenCV exercises in one place.
-  category: study
-  tags: [Python, ML, Web]
-  status: Study
-  links:
-    - { label: GitHub, url: "https://github.com/wlgptjd333/ai-dev-basics" }

@@ -9,7 +9,7 @@ Hyesung Ji's home hub — projects, posts, and links in one place. Built with Je
 | Add or edit a project | `_data/projects.yml` (copy the format at the top) |
 | Show a project on the home page | Add `featured: true` to it |
 | Add a role line or big numbers to a card | `role`, `stats` in `_data/projects.yml` |
-| Change the moving pose card on the home page | `_includes/pose-card.html` (colors: `.pc-*` in `assets/css/site.css`) |
+| Change the moving pose card on the home page | `python3 scripts/replay.py site <this repo>` in the `wlgptjd333` profile repo |
 | Add a filter category | `_data/categories.yml` |
 | Change the intro, links, or "Now" | `_data/profile.yml` |
 | Write a post | Add `_posts/YYYY-MM-DD-title.md` |

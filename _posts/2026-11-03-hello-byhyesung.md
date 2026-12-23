@@ -9,8 +9,8 @@ From today, this is my **home**: the projects I build and the things I learn, al
 
 ## What's here
 
-- **Projects** — AI, apps, and games I've built, plus what I study. Each card links straight to the website, download, or GitHub repo.
-- **Posts** — class notes, project logs, and retrospectives.
+- **Projects** — AI, apps, games, and lab work. Each card links straight to the website, download, or GitHub repo.
+- **Posts** — technical notes, project logs, and retrospectives.
 
 ## Addresses
 
