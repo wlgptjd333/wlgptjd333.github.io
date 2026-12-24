@@ -73,7 +73,7 @@ a:hover { text-decoration: underline; }
 img { max-width: 100%; height: auto; }
 h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 .muted { color: var(--muted); }
-.muted a { text-decoration: underline; text-underline-offset: 2px; }
+.muted a, .prose a { text-decoration: underline; text-underline-offset: 2px; }
 .icon { width: 1em; height: 1em; flex: none; vertical-align: -0.125em; }
 
 .wrap { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
