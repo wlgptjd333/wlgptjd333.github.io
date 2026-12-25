@@ -21,7 +21,7 @@
 - id: body-hero
   title: Body Hero
   emoji: "🥊"
-  role: Team lead, head of development · team of 3
+  role: Lead developer · team of 3
   summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart on CPU, and drives a Godot game over UDP.
   stats:
     - { value: "99.03%", label: holdout accuracy }
