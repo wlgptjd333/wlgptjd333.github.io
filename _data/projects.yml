@@ -6,7 +6,7 @@
 #   title: 화면에 보일 이름
 #   role: 팀 프로젝트일 때만 팀 크기      (개인 프로젝트는 적지 않는다)
 #   color: "#ffc42e"                  (그림 바탕색. 다른 프로젝트와 겹치지 않게)
-#   summary: 짧은 한 문장. 기술 설명은 저장소 README 에 둔다
+#   summary: 짧은 한 구절, 마침표 없이. 기술 설명은 저장소 README 에 둔다
 #   stats:                              (없어도 된다. 바뀌지 않는 측정값만 두 개까지)
 #     - { value: "99.03%", label: action accuracy }
 #   category: app | ai | game | lab     (위쪽 분류 버튼과 연결)
@@ -21,7 +21,7 @@
   title: Body Hero
   role: Lead developer · team of 3
   color: "#5fb0ec"
-  summary: A boxing game you play with a webcam.
+  summary: A boxing game played with a webcam
   stats:
     - { value: "99.03%", label: holdout accuracy }
     - { value: "89.5%", label: on unseen recording groups }
@@ -37,7 +37,7 @@
   title: Kimchi Inspection
   role: Team of 6
   color: "#d8431f"
-  summary: Finds things that shouldn't be in kimchi.
+  summary: Finding what shouldn't be in kimchi
   stats:
     - { value: "87.3%", label: "test mAP, 5 object types" }
     - { value: "73.7%", label: with browning }
@@ -51,7 +51,7 @@
 - id: store-anomaly-service
   title: Unstaffed Store
   color: "#2c2f73"
-  summary: Tells 17 actions apart, from breaking things to falling over.
+  summary: 17 actions, from breaking things to falling over
   stats:
     - { value: "90.2%", label: on a person it never saw }
   category: ai
@@ -78,7 +78,7 @@
 - id: vision-ai-lab
   title: Vision AI Lab
   color: "#b5dfe4"
-  summary: Side experiments, all in one repo.
+  summary: Side experiments, all in one repo
   category: lab
   tags: [Prometheus, Three.js, PyTorch, FastAPI]
   status: Lab
@@ -88,7 +88,7 @@
 - id: machinevision
   title: Machine Vision
   color: "#c9ced6"
-  summary: Rules, OCR, and few-shot learning on factory photos.
+  summary: Rules, OCR, and few-shot learning on factory photos
   category: lab
   tags: [OpenCV, PyTorch, FastAPI]
   status: Lab
@@ -98,7 +98,7 @@
 - id: fastapi-sentiment
   title: Sentiment
   color: "#f7dc9a"
-  summary: Is this sentence positive or negative?
+  summary: Good words or bad words?
   category: lab
   tags: [FastAPI, Hugging Face, Celery]
   status: Lab
@@ -108,7 +108,7 @@
 - id: coinfloat
   title: CoinFloat
   color: "#0e4450"
-  summary: Crypto prices that float over any Android app.
+  summary: Crypto prices floating over any Android app
   category: app
   tags: [Kotlin, WebSocket, JavaScript]
   status: Live
@@ -120,7 +120,7 @@
 - id: keyflow
   title: KeyFlow
   color: "#c6b4f7"
-  summary: Records your keyboard and mouse, then plays it back.
+  summary: Keyboard and mouse, recorded and replayed
   stats:
     - { value: "~100 KB", label: "single file, no install" }
   category: app
@@ -133,7 +133,7 @@
 - id: sori-recorder
   title: Sori Recorder
   color: "#ffb59c"
-  summary: A voice recorder that skips the silence.
+  summary: A voice recorder that skips the silence
   category: app
   tags: [Android, Kotlin, Silero VAD]
   status: In progress

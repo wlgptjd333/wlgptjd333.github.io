@@ -45,6 +45,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.025em; text-wrap: balance; }
 .hero-name { font-size: clamp(50px, 7.4vw, 88px); font-weight: 800; letter-spacing: -.04em; line-height: 1; }
 .hero-name-ko { display: block; margin-bottom: 12px; font-size: 22px; font-weight: 700; letter-spacing: 0; line-height: 1.3; }
 .tagline { max-width: 15em; margin-top: 22px; font-size: 26px; font-weight: 500; line-height: 1.35; letter-spacing: -.015em; text-wrap: balance; }
+.hero-role { margin-top: 8px; font-size: 17px; }
 .link-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
 .link-row a { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 18px; border-radius: 23px; background: #fff; color: #1d1a16; font-weight: 650; text-decoration: none; transition: background .15s, color .15s; }
 .link-row a:first-child, .link-row a:hover { background: #1d1a16; color: #fff; }

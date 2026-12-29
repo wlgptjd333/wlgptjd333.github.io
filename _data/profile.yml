@@ -1,7 +1,8 @@
 # 첫 화면 소개. 고치면 바로 반영된다.
 name: Hyesung Ji
 name_ko: 지혜성
-tagline: Computer vision for boxing games and kimchi.
+role: Software developer
+tagline: From boxing games to kimchi inspection
 
 # 링크. icon: github / mail / blog / link / youtube / instagram
 links:
@@ -15,5 +16,5 @@ links:
 
 # 지금 하고 있는 것 (첫 화면 한 줄). url은 없어도 된다.
 now:
-  text: teaching a camera what doesn't belong in kimchi
+  text: Kimchi inspection
   url: https://github.com/ariuck/Conveyor_Belt_Foreign_Object_Detection_Program

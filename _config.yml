@@ -1,5 +1,5 @@
 title: byhyesung
-description: Hyesung Ji. Computer vision for boxing games and kimchi.
+description: Hyesung Ji. From boxing games to kimchi inspection.
 url: "https://byhyesung.com"
 baseurl: ""
 lang: en
@@ -30,7 +30,7 @@ defaults:
         path: /assets/img/share.png
         width: 1200
         height: 630
-        alt: Hyesung Ji. Computer vision for boxing games and kimchi. A robot throwing a punch
+        alt: Hyesung Ji. From boxing games to kimchi inspection. A robot throwing a punch
   - scope:
       path: ""
       type: posts

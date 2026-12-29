@@ -20,7 +20,7 @@ Hyesung Ji's projects and posts. Jekyll on GitHub Pages, DNS on Cloudflare.
 
 Edit a file on GitHub and commit — the site updates in a minute or two. Works from a phone too.
 
-One sentence per project. If a number needs explaining, leave it out.
+One short phrase per project, no full stop. If a number needs explaining, leave it out.
 
 ### Post format
 
