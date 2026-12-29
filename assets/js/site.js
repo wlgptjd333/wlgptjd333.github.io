@@ -41,3 +41,23 @@
 
   apply(location.hash ? location.hash.slice(1) : 'all');
 })();
+
+// 프로젝트 그림은 처음 보일 때 한 번 움직인다. 마우스를 올리면 다시 움직인다(site.css).
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-seen');
+      io.unobserve(e.target);
+    });
+  }, { threshold: .6 });
+  document.querySelectorAll('.project-art').forEach(function (a) {
+    io.observe(a);
+    a.addEventListener('pointerenter', function () {
+      a.classList.remove('is-seen');
+      void a.offsetWidth;
+      a.classList.add('is-seen');
+    });
+  });
+})();

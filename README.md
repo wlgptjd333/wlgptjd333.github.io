@@ -1,6 +1,6 @@
 # byhyesung.com
 
-Hyesung Ji's home hub — projects, posts, and links in one place. Built with Jekyll on GitHub Pages, with DNS on Cloudflare.
+Hyesung Ji's projects and posts. Jekyll on GitHub Pages, DNS on Cloudflare.
 
 ## How to update
 
@@ -13,9 +13,14 @@ Hyesung Ji's home hub — projects, posts, and links in one place. Built with Je
 | Add a filter category | `_data/categories.yml` |
 | Change the intro, links, or "Now" | `_data/profile.yml` |
 | Write a post | Add `_posts/YYYY-MM-DD-title.md` |
-| Change colors | Tokens at the top of `assets/css/site.css` |
+| Change a project's color | `color` in `_data/projects.yml` |
+| Change a project's drawing | `_includes/art.html`, one SVG per project `id` |
+| Change page colors | Tokens at the top of `assets/css/site.css` |
+| Change the link preview image | Edit `scripts/share.html`, capture it at 1200×630 as `assets/img/share.png` |
 
 Edit a file on GitHub and commit — the site updates in a minute or two. Works from a phone too.
+
+One sentence per project. If a number needs explaining, leave it out.
 
 ### Post format
 
