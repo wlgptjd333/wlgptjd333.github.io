@@ -22,3 +22,11 @@ links:
 now:
   text: Finding foreign objects in kimchi photos, from labeling and training to an inspection service
   url: https://github.com/ariuck/group_3
+
+# 학력과 졸업논문 (첫 화면 맨 아래)
+education:
+  major: Computer Science
+  thesis: A Single-Webcam-Based Real-Time 2D Boxing Exergame Using Lightweight 1D-CNN Motion Recognition
+  note: Undergraduate thesis, 3 co-authors, Oct 2026
+  url: https://github.com/wlgptjd333/body-hero/tree/main/experiments
+  link_label: Experiment code and results

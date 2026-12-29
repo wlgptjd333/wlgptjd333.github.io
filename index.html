@@ -48,3 +48,15 @@ layout: default
   {%- assign recent = site.posts | slice: 0, 5 -%}
   {% include post-list.html posts=recent %}
 </section>
+
+{%- if me.education %}
+<section class="section">
+  <div class="section-head">
+    <h2>Education</h2>
+  </div>
+  <p class="edu-major">{{ me.education.major }}</p>
+  <p class="edu">{{ me.education.thesis }}</p>
+  <p class="edu muted">{{ me.education.note }}</p>
+  <p class="edu"><a href="{{ me.education.url }}" target="_blank" rel="noopener">{{ me.education.link_label }}</a></p>
+</section>
+{%- endif %}

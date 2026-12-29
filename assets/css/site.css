@@ -143,3 +143,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.025em; text-wrap: balance; }
   .page-head { padding: 28px 0 28px; }
   .post-row { grid-template-columns: minmax(0, 1fr) auto; } .post-row-title { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* 학력 */
+.edu-major { margin: 0 0 6px; padding-top: 18px; font-weight: 600; }
+.edu { max-width: 680px; margin: 0 0 6px; }
+.edu:last-child { margin-bottom: 40px; }
