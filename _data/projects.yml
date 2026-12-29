@@ -1,9 +1,8 @@
-# 프로젝트 목록. 새 프로젝트는 아래 형식으로 한 덩어리를 추가하면 카드가 생긴다.
+# 프로젝트 목록. 새 프로젝트는 아래 형식으로 한 덩어리를 추가하면 목록에 한 줄이 생긴다.
 # 첫 화면 "Featured"는 이 파일에 적힌 순서대로 나온다.
 #
 # - id: 영문-소문자-이름          (겹치지 않게)
 #   title: 화면에 보일 이름
-#   emoji: 카드 아이콘 하나
 #   role: 팀 프로젝트일 때만 팀 크기      (개인 프로젝트는 적지 않는다)
 #   summary: 한두 문장 설명
 #   stats:                              (없어도 된다. 큰 숫자 두 개까지(wide는 세 개까지), 바뀌지 않는 측정값만)
@@ -13,14 +12,13 @@
 #   tags: [기술, 이름]
 #   status: Live | In progress | Done | Lab
 #   featured: true                      (첫 화면 "Featured"에 보이기)
-#   wide: true                          (첫 화면에서 가로 전체를 쓰는 큰 카드. 대표작 하나만)
+#   wide: true                          (첫 화면에서 숫자를 가장 크게 보이는 줄. 대표작 하나만)
 #   links:                              (비공개 저장소는 링크를 넣지 않는다)
 #     - { label: Website, url: https://... }
 #     - { label: GitHub, url: https://... }
 
 - id: body-hero
   title: Body Hero
-  emoji: "🥊"
   role: Lead developer · team of 3
   summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart on CPU, and drives a Godot game over UDP.
   stats:
@@ -38,7 +36,6 @@
 
 - id: kimchi-inspection
   title: Kimchi Foreign Object Detection
-  emoji: "🥬"
   role: Team of 6
   summary: Finds foreign objects in kimchi photos, decides pass or fail, and tracks quality by shift. Browning is still an open problem at 5.6% mAP.
   stats:
@@ -53,7 +50,6 @@
 
 - id: store-anomaly-service
   title: Unmanned Store Anomaly Detection
-  emoji: "🏪"
   summary: Tells 17 actions apart per person on camera, from vandalism to falls. Pose training, a GPU inference server, and the web app in one repository.
   stats:
     - { value: "17", label: actions to tell apart }
@@ -67,7 +63,6 @@
 
 - id: bean-leaf-api
   title: Bean Leaf Disease API
-  emoji: "🌱"
   summary: Fine-tuned ResNet-18 to sort bean leaf photos into healthy, angular leaf spot, and rust.
   stats:
     - { value: "97.7%", label: test accuracy }
@@ -81,7 +76,6 @@
 
 - id: vision-ai-lab
   title: Vision AI Lab
-  emoji: "🧪"
   summary: Experiments in serving observability, motion capture on the web, pose sequences, and synthetic data.
   category: lab
   tags: [Prometheus, Three.js, PyTorch, FastAPI]
@@ -91,7 +85,6 @@
 
 - id: machinevision
   title: Machine Vision Inspection
-  emoji: "🔍"
   summary: Rules, SIFT, OCR, anomaly detection, and few-shot learning compared on fixed thresholds, with failures written down.
   category: lab
   tags: [OpenCV, PyTorch, FastAPI]
@@ -101,7 +94,6 @@
 
 - id: fastapi-sentiment
   title: Sentiment Analysis API
-  emoji: "💬"
   summary: A Hugging Face sentiment model served with FastAPI, with database storage and async processing on Redis and Celery.
   category: lab
   tags: [FastAPI, Hugging Face, Celery]
@@ -111,7 +103,6 @@
 
 - id: coinfloat
   title: CoinFloat
-  emoji: "🪙"
   summary: Live crypto prices floating over any Android app, plus one advanced chart shared by the app and the web. No server of its own.
   visual: live-chart
   category: app
@@ -124,7 +115,6 @@
 
 - id: keyflow
   title: KeyFlow
-  emoji: "⌨️"
   summary: Record keyboard and mouse input, edit it as plain text, and repeat it. One small Windows executable with its own script language and editor.
   stats:
     - { value: "~100 KB", label: "single file, no install" }
@@ -137,7 +127,6 @@
 
 - id: sori-recorder
   title: Sori Recorder
-  emoji: "🎙️"
   summary: A personal Android recorder that keeps only the parts where someone is speaking. Voice detection runs on the phone.
   category: app
   tags: [Android, Kotlin, Silero VAD]

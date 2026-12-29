@@ -1,43 +1,29 @@
 {%- assign p = include.project -%}
-{%- case p.status -%}
-{%- when "Live" -%}{%- assign status_class = "live" -%}
-{%- when "In progress" -%}{%- assign status_class = "wip" -%}
-{%- when "Done" -%}{%- assign status_class = "done" -%}
-{%- else -%}{%- assign status_class = "lab" -%}
-{%- endcase -%}
 {%- assign h = include.level | default: 3 %}
-<article class="card project{% if include.wide %} project-wide{% endif %}" data-category="{{ p.category }}" id="{{ p.id }}">
-  <div class="project-main">
-    <div class="project-top">
-      <span class="project-emoji" aria-hidden="true">{{ p.emoji }}</span>
-      <span class="status status-{{ status_class }}">{% if status_class == "live" or status_class == "wip" %}<span class="status-dot" aria-hidden="true"></span>{% endif %}{{ p.status }}</span>
-    </div>
+<article class="project{% if include.wide %} project-wide{% endif %}" data-category="{{ p.category }}" id="{{ p.id }}">
+  <div class="project-name">
     <h{{ h }} class="project-title">{{ p.title }}</h{{ h }}>
-    {%- if p.role %}
-    <p class="project-role">{{ p.role }}</p>
-    {%- endif %}
-    <p class="project-summary">{{ p.summary }}</p>
+    <p class="project-role"><span class="{% if p.status == 'Live' %}status-live{% elsif p.status == 'In progress' %}status-wip{% endif %}">{{ p.status }}</span>{% if p.role %}<br>{{ p.role }}{% endif %}</p>
   </div>
-  <div class="project-side">
-    {%- if p.visual == "live-chart" %}{% include live-chart.html %}{% endif %}
-    {%- if p.stats %}
-    <div class="stats">
-      {%- for s in p.stats %}
-      <div class="stat"><span class="stat-value">{{ s.value }}</span><span class="stat-label">{{ s.label }}</span></div>
-      {%- endfor %}
-    </div>
-    {%- endif %}
+  <div class="project-body">
+    <p class="project-summary">{{ p.summary }}</p>
     {%- if p.tags %}
-    <ul class="tags" aria-label="Tech stack">
-      {%- for t in p.tags %}<li>{{ t }}</li>{% endfor -%}
-    </ul>
+    <p class="tags">{{ p.tags | join: ", " }}</p>
     {%- endif %}
     {%- if p.links %}
     <div class="project-links">
       {%- for l in p.links %}
-      <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}{% include icon.html name="arrow" %}</a>
+      <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
       {%- endfor %}
     </div>
     {%- endif %}
   </div>
+  {%- if p.visual == "live-chart" %}{% include live-chart.html %}{% endif %}
+  {%- if p.stats %}
+  <dl class="stats">
+    {%- for s in p.stats %}
+    <div class="stat"><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>
+    {%- endfor %}
+  </dl>
+  {%- endif %}
 </article>

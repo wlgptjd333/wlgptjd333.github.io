@@ -1,12 +1,11 @@
 # 첫 화면 소개. 고치면 바로 반영된다.
 name: Hyesung Ji
 name_ko: 지혜성
-avatar: https://avatars.githubusercontent.com/u/45970948?v=4
 tagline: I build AI that reads human motion on camera, from data collection to deployment.
-# 이름 아래 알약. 첫 번째만 색이 들어간다.
-chips: [Pose Estimation, Action Recognition, Model Serving]
+# 소개 아래 한 줄로 이어서 보인다.
+focus: [Pose Estimation, Action Recognition, Model Serving]
 
-# 링크 버튼. icon: github / mail / blog / link / youtube / instagram
+# 링크. icon: github / mail / blog / link / youtube / instagram
 links:
   - label: GitHub
     url: https://github.com/wlgptjd333
