@@ -20,7 +20,7 @@
 - id: body-hero
   title: Body Hero
   role: Lead developer · team of 3
-  summary: A 2D boxing game you play with just a webcam. A 19,783-parameter 1D-CNN reads MediaPipe joints, tells 7 moves apart on CPU, and drives a Godot game over UDP.
+  summary: A 2D boxing game you play with just a webcam. A small model reads MediaPipe joints, tells 7 moves apart on CPU, and drives a Godot game over UDP. Figures are for v1.1, a 19,783-parameter 1D-CNN.
   stats:
     - { value: "99.03%", label: holdout accuracy }
     - { value: "89.5%", label: unseen recording groups }
