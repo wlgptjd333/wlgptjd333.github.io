@@ -16,10 +16,7 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
-        <img class="brand-avatar" src="{{ site.data.profile.avatar }}" alt="" width="28" height="28">
-        <span>{{ site.title }}</span>
-      </a>
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav class="nav" aria-label="Main">
         <a href="{{ '/projects/' | relative_url }}" {% if page.url contains '/projects/' %}aria-current="page"{% endif %}>Projects</a>
         <a href="{{ '/posts/' | relative_url }}" {% if page.url contains '/posts/' %}aria-current="page"{% endif %}>Posts</a>
