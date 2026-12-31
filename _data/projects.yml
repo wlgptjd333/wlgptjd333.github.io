@@ -40,7 +40,7 @@
   summary: Finding what shouldn't be in kimchi
   stats:
     - { value: "87.3%", label: "test mAP, 5 object types" }
-    - { value: "73.7%", label: with browning }
+    - { value: "408 / 431", label: objects found }
   category: ai
   tags: [YOLO11, Django, FastAPI, Celery]
   status: In progress
