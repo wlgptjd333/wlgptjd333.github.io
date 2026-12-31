@@ -50,6 +50,7 @@
 
 - id: store-anomaly-service
   title: Unstaffed Store
+  role: Solo development · team-filmed data
   color: "#2c2f73"
   summary: 17 actions, from breaking things to falling over
   stats:
