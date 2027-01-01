@@ -1,5 +1,5 @@
 title: byhyesung
-description: Hyesung Ji — vision AI for human motion, and the APIs that serve it
+description: Hyesung Ji. From boxing games to kimchi inspection.
 url: "https://byhyesung.com"
 baseurl: ""
 lang: en
@@ -22,7 +22,7 @@ plugins:
   - jekyll-sitemap
 
 defaults:
-  # 링크를 공유할 때 뜨는 그림. 프로필 저장소의 scripts/render_hero.py로 만든다
+  # 링크를 공유할 때 뜨는 그림. scripts/share.html을 1200×630으로 찍어 만든다
   - scope:
       path: ""
     values:
@@ -30,7 +30,7 @@ defaults:
         path: /assets/img/share.png
         width: 1200
         height: 630
-        alt: Hyesung Ji. I build AI that reads human motion on camera
+        alt: Hyesung Ji. From boxing games to kimchi inspection. A robot throwing a punch
   - scope:
       path: ""
       type: posts
@@ -39,6 +39,7 @@ defaults:
 
 exclude:
   - README.md
+  - scripts
   - Gemfile
   - Gemfile.lock
   - compose.yaml

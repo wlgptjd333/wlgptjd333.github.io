@@ -1,29 +1,24 @@
 {%- assign p = include.project -%}
 {%- assign h = include.level | default: 3 %}
-<article class="project{% if include.wide %} project-wide{% endif %}" data-category="{{ p.category }}" id="{{ p.id }}">
-  <div class="project-name">
-    <h{{ h }} class="project-title">{{ p.title }}</h{{ h }}>
-    <p class="project-role"><span class="{% if p.status == 'Live' %}status-live{% elsif p.status == 'In progress' %}status-wip{% endif %}">{{ p.status }}</span>{% if p.role %}<br>{{ p.role }}{% endif %}</p>
-  </div>
+<article class="project" data-category="{{ p.category }}" id="{{ p.id }}">
+  <div class="project-art" style="background:{{ p.color }}">{% include art.html id=p.id %}</div>
   <div class="project-body">
+    <h{{ h }} class="project-title">{{ p.title }}</h{{ h }}>
     <p class="project-summary">{{ p.summary }}</p>
-    {%- if p.tags %}
-    <p class="tags">{{ p.tags | join: ", " }}</p>
+    {%- if p.stats %}
+    <dl class="stats">
+      {%- for s in p.stats %}
+      <div class="stat"><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>
+      {%- endfor %}
+    </dl>
     {%- endif %}
+    <p class="project-meta"><span class="status status-{{ p.status | slugify }}">{{ p.status }}</span>{% if p.role %}<span>{{ p.role }}</span>{% endif %}<span>{{ p.tags | join: ", " }}</span></p>
     {%- if p.links %}
     <div class="project-links">
       {%- for l in p.links %}
-      <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
+      <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %} aria-label="{{ l.label }}, {{ p.title }}">{{ l.label }}{% include icon.html name="arrow" %}</a>
       {%- endfor %}
     </div>
     {%- endif %}
   </div>
-  {%- if p.visual == "live-chart" %}{% include live-chart.html %}{% endif %}
-  {%- if p.stats %}
-  <dl class="stats">
-    {%- for s in p.stats %}
-    <div class="stat"><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>
-    {%- endfor %}
-  </dl>
-  {%- endif %}
 </article>

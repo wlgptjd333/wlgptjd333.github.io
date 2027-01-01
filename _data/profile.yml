@@ -1,9 +1,8 @@
 # 첫 화면 소개. 고치면 바로 반영된다.
 name: Hyesung Ji
 name_ko: 지혜성
-tagline: I build AI that reads human motion on camera, from data collection to deployment.
-# 소개 아래 한 줄로 이어서 보인다.
-focus: [Pose Estimation, Action Recognition, Model Serving]
+role: Software developer
+tagline: From boxing games to kimchi inspection
 
 # 링크. icon: github / mail / blog / link / youtube / instagram
 links:
@@ -14,14 +13,11 @@ links:
   - label: Email
     url: mailto:hello@byhyesung.com
     icon: mail
-  - label: Posts
-    url: /posts/
-    icon: blog
 
 # 지금 하고 있는 것 (첫 화면 한 줄). url은 없어도 된다.
 now:
-  text: Finding foreign objects in kimchi photos, from labeling and training to an inspection service
-  url: https://github.com/ariuck/group_3
+  text: Kimchi inspection
+  url: https://github.com/ariuck/Conveyor_Belt_Foreign_Object_Detection_Program
 
 # 학력과 졸업논문 (첫 화면 맨 아래)
 education:

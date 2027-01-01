@@ -6,9 +6,7 @@ layout: default
   <div class="hero-text">
     <h1 class="hero-name">{% if me.name_ko %}<span class="hero-name-ko" lang="ko">{{ me.name_ko }}</span>{% endif %}{{ me.name }}</h1>
     <p class="tagline">{{ me.tagline }}</p>
-    {%- if me.focus %}
-    <p class="focus">{{ me.focus | join: ", " }}</p>
-    {%- endif %}
+    <p class="hero-role">{{ me.role }}</p>
     <div class="link-row">
       {%- for l in me.links %}
       <a href="{{ l.url | relative_url }}"{% if l.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
@@ -31,19 +29,19 @@ layout: default
 
 <section class="section">
   <div class="section-head">
-    <h2>Featured projects</h2>
-    <a class="more" href="{{ '/projects/' | relative_url }}">All projects</a>
+    <h2>Projects</h2>
+    <a class="more" href="{{ '/projects/' | relative_url }}">All {{ site.data.projects.size }}</a>
   </div>
-  <div class="projects">
+  <div class="projects projects-home">
     {%- assign featured = site.data.projects | where: "featured", true -%}
-    {%- for p in featured %}{% include project-card.html project=p wide=p.wide %}{% endfor %}
+    {%- for p in featured %}{% include project-card.html project=p %}{% endfor %}
   </div>
 </section>
 
 <section class="section">
   <div class="section-head">
-    <h2>Recent posts</h2>
-    <a class="more" href="{{ '/posts/' | relative_url }}">All posts</a>
+    <h2>Posts</h2>
+    <a class="more" href="{{ '/posts/' | relative_url }}">All</a>
   </div>
   {%- assign recent = site.posts | slice: 0, 5 -%}
   {% include post-list.html posts=recent %}
