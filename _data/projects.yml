@@ -94,7 +94,7 @@
   tags: [OpenCV, PyTorch, FastAPI]
   status: Lab
   links:
-    - { label: GitHub, url: "https://github.com/wlgptjd333/machine-vision-pipeline" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/vision-ai-lab/tree/main/subject09_machinevision/rule_based" }
 
 - id: fastapi-sentiment
   title: Sentiment
@@ -104,7 +104,7 @@
   tags: [FastAPI, Hugging Face, Celery]
   status: Lab
   links:
-    - { label: GitHub, url: "https://github.com/wlgptjd333/fastapi-sentiment-api" }
+    - { label: GitHub, url: "https://github.com/wlgptjd333/vision-ai-lab/tree/main/subject09_machinevision/fastapi_sentiment" }
 
 - id: coinfloat
   title: CoinFloat
